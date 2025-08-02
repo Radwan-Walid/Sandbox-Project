@@ -1,0 +1,17 @@
+.title {
+    color: red;
+    text-align: center;
+    font-size: 96px;
+}
+
+.div-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: blue;
+}
+
+.change-color {
+    color: blue !important;
+    background-color: yellow !important;
+}
